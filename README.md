@@ -112,6 +112,7 @@ Courses, tutorials, blogs, and educational content.
 - [Simo Ahava Blog](https://www.simoahava.com/) — Advanced analytics implementation content.
 - [CXL Analytics Resources](https://cxl.com/) — Analytics and optimization training.
 - [Google Skillshop](https://skillshop.withgoogle.com/) — Official Google training platform.
+- [Digital Scholar beginner marketing practice](https://digitalscholar.in/beginner-digital-marketing-learning-resources/) — A free GA4 demo-account exercise for comparing traffic channels and documenting a beginner campaign project.
 
 ## Communities
 

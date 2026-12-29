@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, integrations, tutorials, dashboards, APIs, resources, and best practices for Google Analytics.
+
+Google Analytics is one of the most widely used web and app analytics platforms, helping organizations understand user behavior, measure marketing performance, optimize digital experiences, and support data-driven decision making.
+
+This list is intended for marketers, analysts, business owners, product managers, SEO professionals, developers, researchers, and anyone working with Google Analytics.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, integrations, tutorials, dashboards, APIs, resources, and best practices for Google Analytics.
-
-Google Analytics is one of the most widely used web and app analytics platforms, helping organizations understand user behavior, measure marketing performance, optimize digital experiences, and support data-driven decision making.
-
-This list is intended for marketers, analysts, business owners, product managers, SEO professionals, developers, researchers, and anyone working with Google Analytics.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Resources
 

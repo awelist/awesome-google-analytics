@@ -2,8 +2,6 @@ doc "Awesome Google Analytics" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of tools, integrations, tutorials, dashboards, APIs, resources, and best practices for Google Analytics.
   |
   | Google Analytics is one of the most widely used web and app analytics platforms, helping organizations understand user behavior, measure marketing performance, optimize digital experiences, and support data-driven decision making.
@@ -12,6 +10,7 @@ doc "Awesome Google Analytics" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Official Resources" {
     | Official Google Analytics resources and documentation.
     |

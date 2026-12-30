@@ -1,6 +1,6 @@
 doc "Awesome Google Analytics" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of tools, integrations, tutorials, dashboards, APIs, resources, and best practices for Google Analytics.
   |
@@ -8,7 +8,7 @@ doc "Awesome Google Analytics" {
   |
   | This list is intended for marketers, analysts, business owners, product managers, SEO professionals, developers, researchers, and anyone working with Google Analytics.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Official Resources" {
@@ -64,6 +64,7 @@ toc = auto
     | - [Google Analytics Query Explorer](https://ga-dev-tools.google/query-explorer/) — Analytics query testing tool.
     | - [Google Cloud SDK](https://cloud.google.com/sdk) — Command-line tools for Google Cloud services.
     | - [MCP Server for Google Analytics](https://github.com/modelcontextprotocol/servers) — Community projects enabling analytics access through MCP.
+    | - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted MCP server for querying Google Analytics 4 data from AI clients.
   }
 
   section "Integrations" {
@@ -111,15 +112,15 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Digital marketing tools, platforms, and learning resources.
-    | - [Awesome SEO](https://github.com/brandonhimpfen/awesome-seo) — Search engine optimization tools, resources, and guides.
-    | - [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Tools, frameworks, and resources for analytics professionals.
-    | - [Awesome Business Intelligence](https://github.com/brandonhimpfen/awesome-business-intelligence) — Business intelligence platforms and learning resources.
-    | - [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Data science tools, workflows, and educational resources.
-    | - [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis) — APIs, SDKs, and developer resources.
-    | - [Awesome Excel](https://github.com/brandonhimpfen/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
-    | - [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Artificial intelligence tools and resources.
-    | - [Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data) — Open datasets and data resources.
+    | - [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Digital marketing tools, platforms, and learning resources.
+    | - [Awesome SEO](https://github.com/awelist/awesome-seo) — Search engine optimization tools, resources, and guides.
+    | - [Awesome Data Analytics](https://github.com/awelist/awesome-data-analytics) — Tools, frameworks, and resources for analytics professionals.
+    | - [Awesome Business Intelligence](https://github.com/awelist/awesome-business-intelligence) — Business intelligence platforms and learning resources.
+    | - [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Data science tools, workflows, and educational resources.
+    | - [Awesome APIs](https://github.com/awelist/awesome-apis) — APIs, SDKs, and developer resources.
+    | - [Awesome Excel](https://github.com/awelist/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
+    | - [Awesome AI](https://github.com/awelist/awesome-ai) — Artificial intelligence tools and resources.
+    | - [Awesome Open Data](https://github.com/awelist/awesome-open-data) — Open datasets and data resources.
   }
 
   section "Contribute" {
